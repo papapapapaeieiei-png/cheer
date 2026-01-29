@@ -1,0 +1,837 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebApp Tong888</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        .head{
+            background-color: rgb(255, 147, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar navbar-expand-lg sticky-top head shadow">
+        <div class="container">
+             <a href="index.html" ><img src="img/logo_preview_rev_1.png" width="60%"></a> 
+             <ul class="nav">
+                <li class="text-center">
+                    <a href="index.html" class="nav-link text-secondary">หน้าหลัก</a>
+                </li>
+                <li class="text-center">
+                    <a href="#papa" class="nav-link text-secondary">ข่าว</a>
+                </li>
+                <li class="text-center">
+                    <a href="#cheer" class="nav-link text-secondary">Product</a>
+                </li>
+                <li class="text-center">
+                    <a href="user.html" class="nav-link text-secondary">@ ปาลิตา</a>
+                </li>
+             </ul>
+             <ul class="navbar-nav ms-auto">
+                <li class="nav-item active">
+                    <button type="button" class="navbar navbar-toggler"><span class="navbar-toggler-icon"></span></button>
+                </li>
+             </ul>
+        </div>
+    </div>
+    <!--------แบนเนอร์-------->
+    <div class="container">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="img/004_0.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+            <img src="img/003.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+            <img src="img/002.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+    </div>
+    <!---ข่าว--->
+    <div class="container" id="papa">
+        <div class="row">
+             <div class="col-12 col-md-8 col-xl-7 col-xxl-7">
+                 <div class="mt-1">
+                     <font size="+2" color="blue">| ข่าววันนี้</font>
+                 </div>
+                 <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c01.jpg" width="80%"></td>
+                                <td width="70%">คัดแยกขยะรีไซเคิล <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new1">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+
+                       <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c02.jpg" width="80%"></td>
+                                <td width="70%">โลกสีเขียว <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new2">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+
+                       <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c03.jpg" width="80%"></td>
+                                <td width="70%">แยกก่อนทิ้ง ช่วยลดโลกร้อน <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new3">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+
+                      
+                       <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c05.jpg" width="80%"></td>
+                                <td width="70%">ร่วมด้วยช่วยกัน <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new4">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+
+                        <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c06.jpg" width="80%"></td>
+                                <td width="70%">ขยะไม่ไร้ค่า ถ้าเรารู้จักแยก <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new5">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+
+                      <div class="card shadow mt-1">
+                      <div class="card body">
+                         <table width="100%">
+                            <tr>
+                                <td width="30%"><img src="img/c07.jpg" width="80%"></td>
+                                <td width="70%">แยกก่อนทิ้ง <br> <a href="#" class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#new6">อ่านรายละเอียด</a></td>
+                            </tr>
+                         </table>
+                      </div>
+                 </div>
+                 
+                 </div>
+                 
+             </div>
+
+                
+                 </div>
+                 
+             </div>
+             
+            </div>
+            
+                 </div>
+                 <div class="col-12 col-md-4 col-xl-5">
+                    <div class="mt-1">
+                        <font size="+2" color="blue">| สมาชิก</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <td>#</td>
+                                        <td>รูป</td>
+                                        <td>ชื่่อ-สกุล</td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d1"><img src="img/d01.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>ก้องกิดากร จันธิมา</td>
+                                    </tr>
+                                      <tr>
+                                        <td>2</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d2"><img src="img/d02.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>เก็จแก้ว สินศิริ</td>
+                                    </tr>
+                                     <tr>
+                                        <td>3</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d3"><img src="img/d03.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>ปฏิภาณ รุ่งเสถียร</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d4"><img src="img/d04.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>ปาลิตา วงษ์ขันธ์</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d5"><img src="img/d05.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>ภาธร เทียมสิงห์</td>
+                                    </tr>
+                                    <tr>
+                                        <td>6</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d6"><img src="img/d06.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>วชิรวิทย์ นาใจนึก</td>
+                                    </tr>
+                                     <tr>
+                                        <td>7</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d7"><img src="img/d07.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>วรนุช คล้ายจันทร์พงศ์</td>
+                                    </tr>
+                                    <tr>
+                                        <td>8</td>
+                                        <td><a href="#" data-bs-toggle="modal" data-bs-target="#d8"><img src="img/d08.jpg" class="rounded-circle" width="50"></a></td>
+                                        <td>วลิศรา คำพิมูล</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+             </div>
+             
+        </div>
+    </div>
+    <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d01.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นายก้องกิดากร จันธิมา</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 114/8 ซอย3 หนองหัววัว ต.หนองเต่า อ.เมือง จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 045-55441441</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 18 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+     <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d2">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d02.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นางสาวเก็จแก้ว สินศิริ</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 7/1 ม.12 ต.ตองปิด อ.น้ำเกลี้ยง จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 098-4513429</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+     <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d3">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d03.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นายปฏิภาณ รุ่งเสถียร</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 10/3 ม.1 ต.น้ำเงิน อ.วังหิน จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 089-5678902</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d4">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d04.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นางสาวปาลิตา วงษ์ขันธ์</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 93 ม.11 ต.ปรือใหญ่ อ.ขุขันธ์ จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 083-4525537</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d5">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d05.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นายภาธร เทียมสิงห์</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 93 ม.10 ต.อายุ อ.เมือง จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 083-4562143</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+     <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d6">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d06.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นายวชิรวิทย์ นาใจนึก</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 50/4 ม.4 ต.หนองคู อ.เมือง จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 083-7838283</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d7">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d07.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นางสาววรนุช คล้ายจันทร์พงศ์</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 44 ม.8 ต.ตำข้าว อ.พยุห์ จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 087-7877765</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+     <!------ข้อมูลสมาชิก------>
+    <div class="modal fade" id="d8">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                <hr>
+                <table class="table">
+                    <tr>
+                        <td align="center"><img src="img/d08.jpg" width="150" class="rounded-circle"></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label>ชื่่อ-สกุล : นางสาววลิศรา คำพิมูล</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>ที่อยู่ : 88 ม.2 ต.หนองไผ่ อ.เมือง จ.ศรีสะเกษ</label>
+                        </td>
+                    </tr>
+                    <td>
+                            <label>เบอร์โทร : 090-4563214</label>
+                        </td>
+                    </tr>
+                     <td>
+                            <label>อายุ : 19 ปี</label>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+    <!-----new1---->
+    <div class="modal fade" id="new1">
+          <div class="modal-dialog">
+             <div class="modal-content">
+                 <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                 <hr>
+                 <table class="table" width="90%">
+                    <tr>
+                        <td align="center"><img src="img/c01.jpg" width="80%"></td>
+                    </tr>
+                    <tr>
+                        <td><h3>| คัดแยกขยะรีไซเคิล</h3></td>
+                    </tr>
+                    <tr>
+                        <td>การคัดแยกขยะเป็นกระบวนการสำคัญในการจัดการสิ่งแวดล้อม ซึ่งมีประโยชน์มากมาย เช่น ช่วยลดปริมาณขยะที่ต้องนำไปกำจัด ลดภาระเจ้าหน้าที่ เพิ่มมูลค่าขยะรีไซเคิล และลดมลพิษ วิธีการคัดแยกที่ถูกต้องสามารถทำได้โดยแบ่งขยะออกเป็นประเภทหลักๆ ตามสีถังขยะ <br>
+                        <ul>
+                            <li>ถังเขียว: ขยะอินทรีย์ (เศษอาหาร, ใบไม้) ทำปุ๋ยได้</li>
+                            <li>ถังเหลือง: ขยะรีไซเคิล (พลาสติก, แก้ว, กระดาษ) นำกลับมาใช้ใหม่</li>
+                            <li>ถังแดง/เทาฝาส้ม: ขยะอันตราย (ถ่านไฟฉาย, หลอดไฟ) ต้องทิ้งที่จุดรับเฉพาะ</li>
+                            <li>ถังน้ำเงิน/ฟ้า: ขยะทั่วไป (ซองขนม, พลาสติกห่อของ) กำจัดตามกระบวนการ</li>
+                        </ul>
+                        ควรปฏิบัติตามหลัก 3Rs: ลดการใช้ (Reduce), ใช้ซ้ำ (Reuse), และนำกลับมาใช้ใหม่ (Recycle)
+                    </tr>
+                 </table>       
+             </div >
+          </div>
+    </div>
+        <!----new2---->
+        <div class="modal fade" id="new2">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                    <hr>
+                        <table class="table" width="90%">
+                            <td align="center"><img src="img/c02.jpg" width="80%"></td>
+                            <tr>
+                                <td><h3>| โลกสีเขียว</h3></td>
+                                <tr>
+                                    <td>"โลกสีเขียว" คือแนวคิดการสร้างสมดุลระหว่างการใช้ทรัพยากรธรรมชาติและการอนุรักษ์สิ่งแวดล้อมอย่างยั่งยืน โดยเน้นกิจกรรมทางเศรษฐกิจและวิถีชีวิตที่เป็นมิตรต่อสิ่งแวดล้อม<br>
+                                        <ul>
+                                            <li>ความยั่งยืน: การใช้ทรัพยากรอย่างมีประสิทธิภาพเศรษฐกิจสีเขียว: การพัฒนาธุรกิจพลังงานสะอาด</li>
+                                            <li>เศรษฐกิจสีเขียว: การพัฒนาธุรกิจพลังงานสะอาดและการผลิตที่เป็นมิตรต่อสิ่งแวดล้อม</li>
+                                            <li>วิถีชีวิตที่เป็นมิตร: การลดขยะ การใช้ซ้ำ และการสนับสนุนผลิตภัณฑ์สีเขียว</li>
+                                        </ul>
+                                        ทุกคนมีส่วนร่วมได้โดยการแยกขยะ ลดใช้พลาสติก ปลูกต้นไม้ และใช้เทคโนโลยีสะอาด เพื่อรักษาโลกไว้สำหรับอนาคต
+                                </tr>
+                            </tr>
+
+                        </table>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-----new3---->
+        <div class="modal fade" id="new3">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                    <hr>
+                    <table class="table" width="90%">
+                        <td align="center"><img src="img/c03.jpg" width="90%"></td>
+                        <tr>
+                            <td><h3>| แยกก่อนทิ้ง ช่วยลดโลกร้อน</h3></td>
+                            <tr>
+                                <td> "แยกก่อนทิ้ง" เป็นหนึ่งในกิจกรรมที่สำคัญและมีประสิทธิภาพที่สุดที่ทุกคนสามารถทำได้เพื่อช่วยลดภาวะโลกร้อน<br>
+                                    <ul>
+                                        <li>ลดก๊าซมีเทน: การแยกขยะอินทรีย์ไปทำปุ๋ย ช่วยป้องกันการเกิดก๊าซมีเทนจากการฝังกลบ</li>
+                                        <li>ระหยัดพลังงานรีไซเคิล: การนำขยะรีไซเคิลมาผลิตใหม่ ใช้พลังงานน้อยกว่าการผลิตจากวัตถุดิบต้นกำเนิดมาก ช่วยลดการเผาไหม้เชื้อเพลิงฟอสซิล</li>
+                                        <li>ลดการใช้ทรัพยากรธรรมชาติ: ลดการตัดต้นไม้และขุดเจาะทรัพยากร</li>
+                                    </ul>
+                                    การแยกขยะจึงเป็นวิธีง่ายๆ ที่มีประสิทธิภาพในการช่วยลดภาวะโลกร้อน
+                            </tr>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+            
+
+        </div>
+        <!---new4----->
+        <div class="modal fade" id="new4">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                    <hr>
+                    <table class="table" width="90%">
+                        <td align="center"><img src="img/c05.jpg" width="90%"></td>
+                        <tr>
+                            <td><h3>| ร่วมด้วยช่วยกัน</h3></td>
+                            <tr>
+                                <td>"ร่วมด้วยช่วยกัน" สามารถนำไปใช้ในบริบทของการรณรงค์หรือกิจกรรมต่างๆ ได้หลากหลายรูปแบบ โดยมักจะสื่อถึงการเชิญชวนให้ทุกคนมีส่วนร่วมในการทำสิ่งดีๆ เพื่อประโยชน์ส่วนรวม ดังตัวอย่างต่อไปนี้<br>
+                                    <ul>
+                                        <li>ร่วมด้วยช่วยกัน แยกก่อนทิ้ง ลดโลกร้อน</li>
+                                        <li>ร่วมด้วยช่วยกัน สร้างโลกสีเขียว เริ่มต้นที่เราทุกคน</li>
+                                        <li>ร่วมด้วยช่วยกัน ปลูกต้นไม้ เพิ่มพื้นที่สีเขียวให้ชุมชน</li>
+                                    </ul>
+                                    แก่นแท้ของหัวข้อนี้คือการเน้นย้ำถึงพลังของความสามัคคีและการที่ทุกคนต่างมีส่วนสำคัญในการทำให้เป้าหมายร่วมกันสำเร็จลุล่วง
+                            </tr>
+                        </tr>
+
+                    </table>
+                    
+                </div>
+
+            </div>
+
+        </div>
+        <!----new5---->
+        <div class="modal fade" id="new5">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                    <hr>
+                    <table class="table" width="90%">
+                        <td align="center"><img src="img/c06.jpg" width="90%"></td>
+                        <tr>
+                            <td><h3>| ขยะไม่ไร้ค่า ถ้าเรารู้จักแยก</h3></td>
+                            <tr>
+                                <td>ขยะไม่ไร้ค่า ถ้าเรารู้จักแยก" หมายถึงการเปลี่ยนของเหลือใช้ให้มีประโยชน์และมีมูลค่า โดยการคัดแยกที่ถูกต้องช่วยสร้างคุณค่า 3 ด้าน<br>
+                                    <ul>
+                                        <li>เศรษฐกิจ: สร้างรายได้จากการขายขยะรีไซเคิล</li>
+                                        <li>สิ่งแวดล้อม: ลดมลพิษ ลดการใช้พลังงาน และลดการใช้ทรัพยากรธรรมชาติ</li>
+                                        <li>สังคม: สร้างจิตสำนึกและความรับผิดชอบร่วมกัน</li>
+                                    </ul>
+                                    การแยกขยะจึงเป็นการเปลี่ยนขยะให้มีค่าอย่างแท้จริง
+                                    
+                            </tr>
+                        </tr>
+
+                    </table>
+                </div>
+
+            </div>
+
+        </div>
+        <!----new6---->
+        <div class="modal fade" id="new6">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close ms-auto mt-1"></button>
+                    <hr>
+                    <table class="table" width="90%">
+                        <td align="center"><img src="img/c07.jpg" width="90%"></td>
+                        <tr>
+                            <td><h3>| แยกก่อนทิ้ง</h3></td>
+                            <tr>
+                                <td>"แยกก่อนทิ้ง" คือหลักปฏิบัติพื้นฐานในการจัดการขยะอย่างมีประสิทธิภาพ โดยแบ่งออกเป็น 4 ประเภทหลัก<br>
+                                    <ul>
+                                        <li>ขยะอินทรีย์ (เขียว): เศษอาหาร นำไปทำปุ๋ย</li>
+                                        <li>ขยะรีไซเคิล (เหลือง): พลาสติก, แก้ว นำกลับมาใช้ใหม่</li>
+                                        <li>ขยะอันตราย (แดง/ส้ม): ถ่านไฟฉาย ทิ้งที่จุดรับเฉพาะ</li>
+                                        <li>ขยะทั่วไป (น้ำเงิน/ฟ้า): อื่นๆ ที่กำจัดยาก</li>
+                                    </ul>
+                                    ประโยชน์คือช่วยลดปริมาณขยะ สร้างมูลค่า และลดปัญหาสิ่งแวดล้อม
+                            </tr>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+    <!------Product------>
+        <div class="container" id="cheer">
+            <div class="row">
+                <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z1.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>กระเป๋า F4</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 19.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z2.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>chanel</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 50,000.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z3.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>Victoria's</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 899.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z4.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>Puma</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 2,990.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z5.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>Adidas</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 3,500.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="mt-1">
+                        <font size="+2"> | Product...</font>
+                    </div>
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <table class="table">
+                                <tr>
+                                    <td align="center"><img src="img/z6.jpg" width="200px" height="200px"></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><h4>Nike</h4></td>
+                                </tr>
+                                <tr>
+                                    <td align="center"><font size="+4" color="red">฿ 1,990.00</font></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center bg-body-tertiary">
+  <!-- Grid container -->
+  <div class="container pt-4">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-linkedin"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2025 Copyright:
+    <a class="text-body" href="https://mdbootstrap.com/">Palitawong.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+</body>
+</html>
